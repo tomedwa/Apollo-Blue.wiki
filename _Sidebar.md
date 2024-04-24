@@ -15,5 +15,6 @@
 [Equipment Required](Equipment-Required)
 
 ## Progress
+[Progress Timeline](Progress-Timeline)
 
 
