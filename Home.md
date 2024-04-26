@@ -1,7 +1,6 @@
-Welcome to the Apollo-Blue wiki!
+# Apollo-Blue 
+**Custom Keyboard Shortcuts Using Gesture Recognition**
 
-where to get started
+This project uses millimeter-wave (mmWave) sensing technology to detect and interpret human gestures, with the aim of enabling users to assign these gestures to keyboard keys or shortcuts on their computer via our user-friendly graphical interface (GUI).
 
-2-3 sentences summarising the project
-
-quick summary of what each page in the table of contents contains
+You can use the navigation bar on the right to find the page you're looking for.
