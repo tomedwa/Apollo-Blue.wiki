@@ -15,7 +15,7 @@ Our project aims to provide users with a way of controlling computer keys or sho
 | Down | Swiping your hand downwards in front of the sensor | Arrow Pointing Down |
 | Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise |
 | Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise |
-| Forward | Pushing your fist towards the sensor | And X |
+| Forward | Pushing your fist towards the sensor | An X |
 
 ## Flowcharts
 | Jetson NX | Nrf52840_dk | M5Core2 |
