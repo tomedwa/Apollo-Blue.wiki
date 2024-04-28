@@ -3,6 +3,8 @@ Our project aims to provide users with a way of controlling computer keys or sho
 
 All UART communication will be encoded in the JSON format.
 
+To develop the gesture recognition model, we'll use both a USB camera and the mmW radar sensor simultaneously. By synchronising the video and sensor data, we can establish a reliable reference for each gesture, enabling precise training of the gesture recognition model. However, the USB camera will only be used for training purposes and won't be used in the final product.
+
 ## Hardware Block Diagram
 
 ![system_block_diagram](https://github.com/tomedwa/Apollo-Blue/assets/135190075/6a625039-9bf2-49ff-bc9a-5832b26cd8a3)
