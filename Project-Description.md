@@ -1,5 +1,7 @@
 ## Project Summary
-Our project aims to provide users with a way of controlling computer keys or shortcuts via hand gestures. By integrating a mmW radar sensor with an NVIDIA Jetson NX, gestures will be identified using machine learning. The detected gesture is then transmitted to an nrf52840_dk development board via UART. The nrf52840_dk is used to relay the detected gesture to an M5Core2 using Bluetooth. The M5Core2 then receives these gestures on the user's end and interacts with the GUI application on the user's computer. Upon receiving a gesture, the M5Core2 displays it as an icon and transmits it to the computer through UART.
+Our project aims to provide users with a way of controlling computer keys or shortcuts via hand gestures. By integrating a mmW radar sensor with an NVIDIA Jetson NX, gestures will be identified using machine learning. The detected gesture is then transmitted to an nrf52840_dk development board via UART. The nrf52840_dk is used to advertise the detected gesture using the ble iBeacon protocol. The M5Core2 filters for the iBeacon messages from the nrf52840_dk and extracts the gesture. Upon receiving a gesture, the M5Core2 displays it as an icon and transmits it to the computer through UART.
+
+All UART communication will be encoded in the JSON format.
 
 ## Hardware Block Diagram
 
