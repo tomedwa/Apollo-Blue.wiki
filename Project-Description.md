@@ -9,13 +9,13 @@ Our project aims to provide users with a way of controlling computer keys or sho
 
 | Gesture | Description | Icon on the M5core2 |
 |---|---|---|
-| Left | Swiping your hand from right to left in front of the sensor | pic here |
-| Right | Swiping your hand from left to right in front of the sensor | pic here |
-| Up | Swiping your hand upwards in front of the sensor | pic here |
-| Down | Swiping your hand downwards in front of the sensor | pic here |
-| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | pic here |
-| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | pic here |
-| Forward | Pushing your fist towards the sensor | pic here |
+| Left | Swiping your hand from right to left in front of the sensor | Arrow pointing left |
+| Right | Swiping your hand from left to right in front of the sensor | Arrow pointing Right |
+| Up | Swiping your hand upwards in front of the sensor | Arrow Pointing Up |
+| Down | Swiping your hand downwards in front of the sensor | Arrow Pointing Down |
+| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise |
+| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise |
+| Forward | Pushing your fist towards the sensor | And X |
 
 ## Flowcharts
 | Jetson NX | Nrf52840_dk | M5Core2 |
