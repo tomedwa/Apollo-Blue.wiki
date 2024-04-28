@@ -1,3 +1,5 @@
+removing this page before submission. This info will be in the project description page
+
 todo
 
 hardware architecture
