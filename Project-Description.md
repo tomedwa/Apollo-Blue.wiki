@@ -59,6 +59,7 @@ It is clear in the below diagram that we have decided to design the communicatio
 GOAL: Real time gesture recognition
     1. Train using camera and mmW radar data.
         * Extract holistic keypoints on camera using mediapipe holistic [Link](https://github.com/google/mediapipe/blob/master/docs/solutions/holistic.md)
+        
         * Sync data with sensor
     2. Train an LSTM DL Model with synched data
     3. Make real time predictions using sequences
