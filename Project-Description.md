@@ -1,9 +1,11 @@
-Our project provides users with a way of controlling computer keys or shortcuts via hand gestures. By integrating the AWR1843BOOST radar sensor with an NVIDIA Jetson NX, gestures are identified through a neural network. The detected gesture is then transmitted to an nrf52840_dk development board. The nrf52840_dk is used to relay the detected gesture to an M5Core2, where gestures are visually represented on the display. These gestures are subsequently sent to the user's PC via UART, where they are processed by a GUI application. This plug-and-play solution offers users the flexibility to customize their computing experience by effortlessly binding gestures to desired keys.
+## Project Summary
+Our project aims to provide users with a way of controlling computer keys or shortcuts via hand gestures. By integrating a mmW radar sensor with an NVIDIA Jetson NX, gestures will be identified using machine learning. The detected gesture is then transmitted to an nrf52840_dk development board via UART. The nrf52840_dk is used to relay the detected gesture to an M5Core2 using Bluetooth. The M5Core2 then receives these gestures on the user's end and interacts with the GUI application on the user's computer. Upon receiving a gesture, the M5Core2 displays it as an icon and transmits it to the computer through UART.
 
-Visit the [System Overview](https://github.com/tomedwa/Apollo-Blue/wiki/System-Overview) page for a detailed description of the entire system with diagrams.
+## Hardware Block Diagram
 
+![system_block_diagram](https://github.com/tomedwa/Apollo-Blue/assets/135190075/6a625039-9bf2-49ff-bc9a-5832b26cd8a3)
 
-# Available Gestures
+## Set list of gestures to implement
 
 | Gesture | Description | Icon on the M5core2 |
 |---|---|---|
