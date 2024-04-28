@@ -20,3 +20,4 @@ Our project aims to provide users with a way of controlling computer keys or sho
 ## DIKW Pyramid Abstraction???
 
 ## Wireless Network Communications
+detail about how ble is implemented and how connection is established
