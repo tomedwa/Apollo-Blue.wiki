@@ -17,4 +17,6 @@ Our project aims to provide users with a way of controlling computer keys or sho
 | Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | pic here |
 | Forward | Pushing your fist towards the sensor | pic here |
 
-## System Integration
+## DIKW Pyramid Abstraction???
+
+## Wireless Network Communications
