@@ -18,9 +18,9 @@ Our project aims to provide users with a way of controlling computer keys or sho
 | Forward | Pushing your fist towards the sensor | pic here |
 
 ## Flowcharts
-| Nrf52840_dk | M5Core2 |
-|---|---|
-| ![flowchart_m5core2](https://github.com/tomedwa/Apollo-Blue/assets/135190075/f47e027c-293e-49b9-97ad-942959cd1b59) | ![flowchart_nrf52840_dk](https://github.com/tomedwa/Apollo-Blue/assets/135190075/d79c1171-bf5c-4a5b-b84b-84b831a04097) |
+| Nrf52840_dk | M5Core2 | Jetson NX |
+|---|---|---|
+| ![flowchart_m5core2](https://github.com/tomedwa/Apollo-Blue/assets/135190075/f47e027c-293e-49b9-97ad-942959cd1b59) | ![flowchart_nrf52840_dk](https://github.com/tomedwa/Apollo-Blue/assets/135190075/d79c1171-bf5c-4a5b-b84b-84b831a04097) | ![flowchart_jetsonnx](https://github.com/tomedwa/Apollo-Blue/assets/135190075/2ec6e871-cbfa-4126-bc9f-0460523307ed) |
 
 ## Wireless Network Communications
 detail about how ble is implemented and how connection is established
