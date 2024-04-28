@@ -46,4 +46,6 @@ struct bt_data modified_ad[] = {
 
 Above is the proposed structure of the iBeacon advertisement packet for transmitting the gesture information. The MAJOR and MINOR numbers are used to store the data to be send. The MAJOR number will hold an id number for each gesture. This number is a uint16_t and will be incremented for every new gesture detected. This tells the M5Core2 when the advertisement packet has been updated. The MINOR number will have the gesture type id.
 
+This packet will be advertised in 100ms intervals to ensure low latency transfer when new data is transmitted.
+
 ## DIKW Pyramid Abstraction???
