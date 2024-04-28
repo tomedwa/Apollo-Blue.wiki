@@ -55,5 +55,14 @@ It is clear in the below diagram that we have decided to design the communicatio
 
 ![protocol_diagram](https://github.com/tomedwa/Apollo-Blue/assets/135190075/a09d15f2-5bd0-4093-a48e-75ca9ba35ad7)
 
+## Machine Learning Approach
+GOAL: Real time gesture recognition
+    1. Train using camera and mmW radar data.
+        * Extract holistic keypoints on camera using mediapipe holistic [Link](https://github.com/google/mediapipe/blob/master/docs/solutions/holistic.md)
+        * Sync data with sensor
+    2. Train an LSTM DL Model with synched data
+    3. Make real time predictions using sequences
+        
+
 ## DIKW Pyramid Abstraction
 TODO!!
