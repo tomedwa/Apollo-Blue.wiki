@@ -9,15 +9,15 @@ All UART communication will be encoded in the JSON format.
 
 ## Set list of gestures to implement
 
-| Gesture | Description | Icon on the M5core2 |
-|---|---|---|
-| Left | Swiping your hand from right to left in front of the sensor | Arrow pointing left |
-| Right | Swiping your hand from left to right in front of the sensor | Arrow pointing Right |
-| Up | Swiping your hand upwards in front of the sensor | Arrow Pointing Up |
-| Down | Swiping your hand downwards in front of the sensor | Arrow Pointing Down |
-| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise |
-| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise |
-| Forward | Pushing your fist towards the sensor | An X |
+| Gesture | Description | Icon on the M5core2 | Gesture ID |
+|---|---|---|---|
+| Left | Swiping your hand from right to left in front of the sensor | Arrow pointing left | 0x01 |
+| Right | Swiping your hand from left to right in front of the sensor | Arrow pointing Right | 0x02 |
+| Up | Swiping your hand upwards in front of the sensor | Arrow Pointing Up | 0x03 |
+| Down | Swiping your hand downwards in front of the sensor | Arrow Pointing Down | 0x04 |
+| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise | 0x05 |
+| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise | 0x05 |
+| Forward | Pushing your fist towards the sensor | An X | 0x06 |
 
 ## Flowcharts
 | Jetson NX | Nrf52840_dk | M5Core2 |
@@ -25,6 +25,25 @@ All UART communication will be encoded in the JSON format.
 | ![flowchart_jetsonnx](https://github.com/tomedwa/Apollo-Blue/assets/135190075/747862ce-6e82-4db7-b504-7cdd3ddbd074) | ![flowchart_nrf52840_dk](https://github.com/tomedwa/Apollo-Blue/assets/135190075/d79c1171-bf5c-4a5b-b84b-84b831a04097) | ![flowchart_m5core2](https://github.com/tomedwa/Apollo-Blue/assets/135190075/f47e027c-293e-49b9-97ad-942959cd1b59) |
 
 ## Wireless Network Communications
-detail about how ble is implemented and how connection is established
+We have decided to use the iBeacon protocol for communication between the nrf52840_dk and M5Core2 devices. This is because it is easy to implement and the lightweight iBeacon protocol is ideal for this project as very small amounts of data are being transmitted at a time. 
+
+```
+struct bt_data modified_ad[] = {
+    BT_DATA_BYTES(BT_DATA_FLAGS, BT_LE_AD_NO_BREDR),
+    BT_DATA_BYTES(BT_DATA_MANUFACTURER_DATA,
+        0x4c, 0x00, /* Apple */
+        0x02, 0x15, /* iBeacon */
+        'A', 'P', 'O', 'L', /* UUID[15..12] */
+        'L', 'O', /* UUID[11..10] */
+        '-', 'B', /* UUID[9..8] */
+        'L', 'U', /* UUID[7..6] */
+        'E', 0x01, 0x02, 0x03, 0x04 0x05, /* UUID[5..0] */
+        countHighByte, countLowByte, /* Major */
+        0x00, gestureID, /* Minor */
+        IBEACON_RSSI) /* Calibrated RSSI @ 1m */
+};
+```
+
+Above is the proposed structure of the iBeacon advertisement packet for transmitting the gesture information. The MAJOR and MINOR numbers are used to store the data to be send. The MAJOR number will hold an id number for each gesture. This number is a uint16_t and will be incremented for every new gesture detected. This tells the M5Core2 when the advertisement packet has been updated. The MINOR number will have the gesture type id.
 
 ## DIKW Pyramid Abstraction???
