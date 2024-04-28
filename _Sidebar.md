@@ -7,8 +7,6 @@
 ## Project Overview
 [Project Description](Project-Description)
 
-[System Overview](System-Overview)
-
 [Performance Indicators](Performance-Indicators)
 
 ## Equipment
