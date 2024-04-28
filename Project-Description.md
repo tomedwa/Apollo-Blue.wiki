@@ -5,12 +5,12 @@ Visit the [System Overview](https://github.com/tomedwa/Apollo-Blue/wiki/System-O
 
 # Available Gestures
 
-| Gesture | Description |
-|---|---|
-| Left | Swiping your hand from right to left in front of the sensor |
-| Right | Swiping your hand from left to right in front of the sensor |
-| Up | Swiping your hand upwards in front of the sensor |
-| Down | Swiping your hand downwards in front of the sensor |
-| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor |
-| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor |
-| Forward | Pushing your fist towards the sensor |
+| Gesture | Description | Icon on the M5core2 |
+|---|---|---|
+| Left | Swiping your hand from right to left in front of the sensor | pic here |
+| Right | Swiping your hand from left to right in front of the sensor | pic here |
+| Up | Swiping your hand upwards in front of the sensor | pic here |
+| Down | Swiping your hand downwards in front of the sensor | pic here |
+| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | pic here |
+| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | pic here |
+| Forward | Pushing your fist towards the sensor | pic here |
