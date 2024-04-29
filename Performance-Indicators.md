@@ -1,17 +1,34 @@
-## 1. Gesture Recognition Accuracy
-The gesture recognition accurately identifies all of the defined gestures. The accuracy should be good enough for the user to bind the gestures to the arrow keys and play the game 2048 using only gestures.
+## Key Performance Indicators (KPIs) for Gesture Recognition Project
 
-## 2. Gesture Recognition Latency
-The latency of gesture recognition should be consistent and no more that 2-3 seconds max.
+### 1. Gesture Recognition Accuracy
+- **Objective:** Ensure that the gesture recognition system accurately identifies all defined gestures.
+- **Metric:** Percentage of gestures correctly recognized out of the total gestures attempted.
+- **Target:** High accuracy to allow users to control and play the game "2048" using gestures as inputs for arrow keys.
+- **Data Collection:** Log and analyze the outcomes of gesture recognition attempts during testing sessions.
 
-## 3. Bluetooth Communication Reliability
-The Bluetooth communication from the nrf52840_dk to the M5Core2 should be stable. The strength of the connection will be displayed in the GUI on the PC.
+### 2. Gesture Recognition Latency
+- **Objective:** Minimize the delay from gesture initiation to system recognition.
+- **Metric:** Time taken (in seconds) from the end of a gesture to its recognition by the system.
+- **Target:** Consistently achieve a latency of no more than 2-3 seconds.
+- **Data Collection:** Use timestamps in the system logs to measure and record the latency for each gesture.
 
-## 4. GUI Application 
-The GUI application is reliable and has the following features:
-    * RSSI strength of the iBeacon packets received in the M5Core2
-    * Options to bind the gestures to any keyboard key.
-    * Toggle gesture recognition on/off
+### 3. Bluetooth Communication Reliability
+- **Objective:** Maintain stable Bluetooth communication between the nrf52840_dk and the M5Core2.
+- **Metric:** Stability and strength of the Bluetooth connection, displayed on the GUI.
+- **Target:** Achieve and maintain a strong connection with minimal dropouts during operation.
+- **Data Collection:** Monitor and log connection strength and interruptions displayed on the PC’s GUI.
 
-## 5. M5Core2 Icon Display
-The correct gesture is displayed reliably on the M5Core2 with low latency.
+### 4. GUI Application
+- **Objective:** Ensure that the GUI application is user-friendly and functions reliably.
+- **Metric:** Functional assessment of key features:
+  - RSSI strength of the iBeacon packets received in the M5Core2.
+  - Ability to bind gestures to any keyboard key.
+  - Toggle for turning gesture recognition on and off.
+- **Target:** All features must be fully operational with no critical bugs.
+- **Data Collection:** Perform user testing and collect feedback on GUI functionality and reliability.
+
+### 5. M5Core2 Icon Display
+- **Objective:** Display the correct gesture icons on the M5Core2 quickly and accurately.
+- **Metric:** Accuracy and latency of icon displays following gesture recognition.
+- **Target:** Icons must be displayed with correct correspondence to recognized gestures with a latency of less than 1 second.
+- **Data Collection:** Log the timing and accuracy of icon displays during user interaction trials.
