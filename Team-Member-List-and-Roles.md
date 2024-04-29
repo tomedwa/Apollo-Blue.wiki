@@ -1,6 +1,6 @@
 Both team members will be working together to implement machine learning for gesture recognition on the Jetson NX. This includes collecting and labeling training and testing data. 
 
-## Jonas Ekroll Glenne - student number
+## Jonas Ekroll Glenne - 48210294
 * Set up AWR1843 sensor and interface with the Jetson NX
 * M5Core2
     * UART to user PC
