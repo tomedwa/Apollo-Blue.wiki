@@ -4,8 +4,6 @@
     * JSON encoding for UART communication
 * Zephyr project created for nrf52840_dk
     * iBeacon advertisement draft
-    * UART receiver draft
-    * JSON decoding
 * Research about potential methods of training a machine learning model
 
 ## Week 10
