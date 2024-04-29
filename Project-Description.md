@@ -69,4 +69,25 @@ It is clear in the below diagram that we have decided to design the communicatio
         
 
 ## DIKW Pyramid Abstraction
-TODO!!
+
+### Data
+- **Radar Signals:** Raw signal outputs from mmW Radar devices.
+- **Gesture Data:** Initial gesture recognition data before processing.
+- **Bluetooth Packets:** Raw data packets transmitted via Bluetooth from the nrf52840_dk to the M5Core2.
+- **Machine Learning Inputs:** Raw data used for training gesture recognition models.
+
+### Information
+- **Processed Gestures:** Gesture data processed to identify specific gesture patterns.
+- **Bluetooth Connection Status:** Information about the stability and strength of Bluetooth connections.
+- **Gesture-to-Command Mapping:** Mapping of recognized gestures to specific keyboard commands for HID interface.
+- **Programming Frameworks and Tools:** Utilization of specific software and tools like TensorFlow for machine learning.
+
+### Knowledge
+- **Gesture Recognition Algorithms:** Advanced understanding of how radar data correlates with specific hand gestures.
+- **Signal Integrity Influences:** Knowledge of how environmental factors and system settings impact signal processing and recognition accuracy.
+- **System Integration:** Comprehensive understanding of integrating mmW Radar with Jetson NX and M5Core2, ensuring compatibility and optimal performance.
+
+### Wisdom
+- **System Optimization:** Tailoring algorithms to enhance recognition accuracy and reduce latency based on real-world testing feedback.
+- **User Interface Design:** Creating a GUI that intuitively displays gesture recognition status and allows easy customization of gesture-to-command bindings.
+- **Adaptive Use of Technology:** Strategic decisions to use machine learning for improving gesture recognition over time, making the system smarter and more reliable.
