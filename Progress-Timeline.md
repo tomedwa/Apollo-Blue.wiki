@@ -7,6 +7,8 @@
 * Research about potential methods of training a machine learning model
 
 ## Week 10
+* Got data from the radar to the PC, and read by a python-script
+* Made the M5Core2 display different arrows, to prepare it for implementation
 
 ## Week 11
 
