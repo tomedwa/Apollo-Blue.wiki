@@ -9,7 +9,6 @@
 ## Week 10
 * Got data from the radar to the PC, and read by a python-script
 * Made the M5Core2 display different arrows, to prepare it for implementation
-![](https://github.com/tomedwa/Apollo-Blue/blob/317a7e861df7befdcaa553eb64e1c3af10910328/img_video/VID20240501202156~2.mp4)
 
 ## Week 11
 
