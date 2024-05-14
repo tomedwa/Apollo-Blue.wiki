@@ -11,7 +11,10 @@
 * Made the M5Core2 display different arrows, to prepare it for implementation
 
 ## Week 11
+* Experimenting with methods of filtering sensor data.
+* Researching methods of collecting training data from the sensor
 
 ## Week 12
+* Trained a model to recognise 4 basic gestures (left, right, up, down)
 
 ## Week 13
