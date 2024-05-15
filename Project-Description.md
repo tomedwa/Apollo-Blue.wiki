@@ -19,9 +19,8 @@ A Synthetic Aperture radar will be implemented on the Jetson NX where the sensor
 | Right | Swiping your hand from left to right in front of the sensor | Arrow pointing Right | 0x02 |
 | Up | Swiping your hand upwards in front of the sensor | Arrow Pointing Up | 0x03 |
 | Down | Swiping your hand downwards in front of the sensor | Arrow Pointing Down | 0x04 |
-| Rotate Left | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise | 0x05 |
-| Rotate Right | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise | 0x06 |
-| Forward | Pushing your fist towards the sensor | An X | 0x07 |
+| Rotate Left | Making a circular anti-clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction clockwise | 0x05 |
+| Rotate Right | Making a circular clockwise motion with your hand in front of the sensor | Arrow pointing in a circular direction anti-clockwise | 0x06 |
 
 ## Flowcharts
 | Jetson NX | Nrf52840_dk | M5Core2 |
