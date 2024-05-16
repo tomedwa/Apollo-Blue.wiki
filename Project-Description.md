@@ -1,11 +1,9 @@
 ## Project Summary
-Our project aims to provide users with a way of controlling computer keys or shortcuts via hand gestures. By integrating a mmW radar sensor with an NVIDIA Jetson NX, gestures will be identified using machine learning. The detected gesture is then transmitted to an nrf52840_dk development board via UART. The nrf52840_dk is used to advertise the detected gesture using the ble iBeacon protocol. The M5Core2 filters for the iBeacon messages from the nrf52840_dk and extracts the gesture. Upon receiving a gesture, the M5Core2 displays it as an icon and transmits it to the computer through UART.
+Our project aims to provide users with a way of controlling computer keys or shortcuts via hand gestures. Using the data collected from a mmW radar sensor, gestures will be identified using machine learning. The detected gesture is then transmitted to an nrf52840_dk development board via UART. The nrf52840_dk is used to advertise the detected gesture using the ble iBeacon protocol. The M5Core2 filters for the iBeacon messages from the nrf52840_dk and extracts the gesture. Upon receiving a gesture, the M5Core2 displays it as an icon and transmits it to the computer through UART.
 
 All UART communication will be encoded in the JSON format.
 
-To develop the gesture recognition model, we'll use both a USB camera and the mmW radar sensor simultaneously. By synchronising the video and sensor data, we can establish a reliable reference for each gesture, enabling precise training of the gesture recognition model. However, the USB camera will only be used for training purposes and won't be used in the final product.
-
-A Synthetic Aperture radar will be implemented on the Jetson NX where the sensor data is received.
+A Synthetic Aperture radar will be implemented on the computer that interfaces directly with the mmw radar sensor.
 
 ## Hardware Block Diagram
 
@@ -59,11 +57,9 @@ It is clear in the below diagram that we have decided to design the communicatio
 ## Machine Learning Approach
 **GOAL:** Real-time gesture recognition
 
-1. Train using camera and mmW radar data.
-    - Extract holistic keypoints on camera using [mediapipe holistic](https://github.com/google/mediapipe/blob/master/docs/solutions/holistic.md).
-    - Sync data with sensor.
-2. Train an LSTM DL Model with synched data.
-3. Make real-time predictions using sequences.
+1. Filter the data from the mmw radar sensor to ensure the collected data is as reliable as possible.
+2. Train a machine learning model to recognise gestures.
+3. Make accurate real-time predictions.
 
         
 
