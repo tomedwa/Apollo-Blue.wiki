@@ -9,6 +9,8 @@
 
 [Performance Indicators](Performance-Indicators)
 
+[User interface (GUI)](GUI)
+
 ## Equipment
 [Equipment Required](Equipment-Required)
 
