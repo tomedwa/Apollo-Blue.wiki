@@ -17,5 +17,6 @@
 ## Week 12
 * Trained a model to recognise 4 basic gestures (left, right, up, down, rotate left, rotate right)
 * Establish bluetooth communication between nrf52840 and the M5Core2
+* Creating GUI and establishing serial communication between GUI and M5Core2
 
 ## Week 13
