@@ -17,6 +17,8 @@
 
 [Challenges and Issues](Challenges-and-Issues)
 
+[Machine Learning Approach](Machine-Learning-Approach)
+
 ## Equipment
 [Equipment Required](Equipment-Required)
 
