@@ -11,7 +11,7 @@
 
 [User interface (GUI)](GUI)
 
-[M5Core2: Overview and Customization](M5Core2:-Overview-and-Customization)
+[M5Core2: Overview and Customization](https://github.com/tomedwa/Apollo-Blue/wiki/M5Core2:-Overview-and-Customization)
 
 ## Equipment
 [Equipment Required](Equipment-Required)
