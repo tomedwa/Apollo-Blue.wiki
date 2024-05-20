@@ -51,7 +51,7 @@ test_loss, test_accuracy = model.evaluate(x_test, y_test)
 ```
 
 ## Making predictions
-For predicting gestures in real time, 30 frames of data are collected and processed to be in the same format as what the model was trained on and fed into the trained model. The model then returns an array that indicates its certainty of whether an action has been detected. An action is deemed valid only if the model is more than 85% certain.
+For predicting gestures in real time, 30 frames of data are collected and processed to be in the same format as what the model was trained on and fed into the trained model. The model then returns an array that indicates its certainty of whether an action has been detected. An action is deemed valid only if the model is more than 85% certain. The predict_window.py script is used to real time gesture recognition.
 
 ```
 pred_data = X_b.flatten()
