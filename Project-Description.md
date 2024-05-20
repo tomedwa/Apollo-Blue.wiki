@@ -5,6 +5,9 @@ Our project aims to provide users with a way of controlling computer keys or sho
 
 ![hardware_block](https://github.com/tomedwa/Apollo-Blue/assets/135190075/c12cb637-cfd1-44b9-8517-619c996ea8d1)
 
+## Modular Firmware Architecture
+We implemented a modular firmware architecture to facilitate easy updates and feature additions. This includes creating separate drivers for UART and iBeacon tasks on the NRF52840, allowing new features to be integrated without disrupting existing functionality. Additionally, by using the iBeacon protocol for communication with user devices, the project employs a one-to-many communication architecture. This enables a single radar sensor to control multiple devices simultaneously, providing a scalable framework for future expansion.
+
 ## Set list of gestures to implement
 
 | Gesture | Description | Icon on the M5core2 | Gesture ID |
