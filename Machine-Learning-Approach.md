@@ -3,7 +3,7 @@ This section outlines the approach taken for collecting data, training a machine
 Data Collection
 Undoubtedly the most boring (yet most important) part of the project is collecting gesture data. The sensor_data_collector.py script was used for this purpose. The script works by counting to three and, on three, it collects 30 data points for a specific gesture and saves them as a numpy array in the gesture_data directory. This process is repeated a number of times specified by the user for each gesture.
 
-In the code snippet below, the user must specify the action_index to correspond to the gesture they are trying to collect data for. For example, action_index = 5 corresponds to the 'down' gesture. The script will then run and collect the same gesture 30 times in a row, giving the user a few seconds in between collections to reposition themselves.
+In the code snippet below from the sensor_data_collector.py script, the user must specify the action_index to correspond to the gesture they are trying to collect data for. For example, action_index = 5 corresponds to the 'down' gesture. The script will then run and collect the same gesture 30 times in a row, giving the user a few seconds in between collections to reposition themselves.
 
 ```
 frame_number = 0
@@ -80,3 +80,16 @@ time.sleep(1)
 ```
 
 This code snippet demonstrates the process of making predictions in real-time based on the collected sensor data. If a gesture is detected with high confidence (greater than 85%), the corresponding action is executed. Otherwise, it is indicated that no gesture was detected.
+
+## Configurability
+The project is configured in a way that new gestures or additional gesture data can be collected and the model can be retrained very easily. 
+The process for adding additional gestures or recording more data is:
+### 1. Record more data using the sensor_data_collector.py
+Specify the sequence_number and max_sequence and the action_index for the existing or new action.
+Then record the data.
+
+### 2. Pre-process the data using the package_gesture_data_npz.py script
+
+### 3. Train the model using this new data. gesture_model_training.py
+
+### 4. Update the actions array if necessary and off you go! predict_window.py
