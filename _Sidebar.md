@@ -15,6 +15,8 @@
 
 [Implementation](Implementation)
 
+[Challenges and Issues](Challenges-and-Issues)
+
 ## Equipment
 [Equipment Required](Equipment-Required)
 
