@@ -16,7 +16,9 @@
 
 ## Week 12
 * Trained a model to recognise 4 basic gestures (left, right, up, down, rotate left, rotate right)
-* Establish bluetooth communication between nrf52840 and the M5Core2
+* Establish Bluetooth communication between nrf52840 and the M5Core2
 * Creating GUI and establishing serial communication between GUI and M5Core2
+* Got the M5Core2 to work with rotation gestures as well
 
 ## Week 13
+* Made the m5Core2 config file, to make it easier for other users to change the MAC address and gestures to fit their project better.
