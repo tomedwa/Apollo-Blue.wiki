@@ -48,7 +48,7 @@ This packet will be advertised in 100ms intervals to ensure low latency transfer
 ### Protocol Communication Diagram
 It is clear in the below diagram that we have decided to design the communication for the project to be as simple as possible to meet the design needs. All UART communication is JSON encoded and the iBeacon data is stored in the MAJOR and MINOR numbers.
 
-![protocol_diagram](https://github.com/tomedwa/Apollo-Blue/assets/135190075/555c86af-d45c-4eab-b19a-12790470f300)
+![proto](https://github.com/tomedwa/Apollo-Blue/assets/135190075/7ac1ac7c-6dcd-4f27-aa8a-cf9b421ea5d8)
 
 ## Machine Learning Approach
 **GOAL:** Real-time gesture recognition
