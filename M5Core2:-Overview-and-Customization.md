@@ -1,6 +1,4 @@
-## Quick Guide: M5Core2 Overview and Customization
-
-### System Overview
+## System Overview
 
 The project uses an M5Core2 device to display and send gestures detected via Bluetooth from an iBeacon. The main steps are:
 1. **Initialization**: Sets up the M5Core2 display and BLE communication.
@@ -8,18 +6,18 @@ The project uses an M5Core2 device to display and send gestures detected via Blu
 3. **Data Processing**: Extracts gesture information from iBeacon data.
 4. **Display and Send**: Displays the identified gesture on the M5Core2 and sends it to the GUI over UART.
 
-### Configuration
+## Configuration
 
 You can customize the system by modifying the `4011_ibeacon_config.h` file.
 
-#### iBeacon MAC Address
+### iBeacon MAC Address
 
 Change the MAC address to match your iBeacon:
 ```cpp
 const std::string targetMAC = "AA:BB:CC:DD:EE:FF";
 ```
 
-#### Gesture Definitions
+### Gesture Definitions
 
 Update gesture names and IDs as needed:
 - The `GestureID` is the hex value received in the minor package over Bluetooth.
@@ -39,7 +37,7 @@ const char* gestures[] = {
 };
 ```
 
-#### Display Colors
+### Display Colors
 
 Customize the display colors:
 ```cpp
@@ -47,7 +45,7 @@ const uint16_t SCREEN_BACKGROUND = BLACK; // Change to your preferred color
 const uint16_t TEXT_COLOR = WHITE;        // Change to your preferred color
 ```
 
-### Example Configuration
+## Example Configuration
 
 Here's an example with a new gesture and custom colors:
 ```cpp
