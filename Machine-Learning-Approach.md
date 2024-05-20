@@ -43,3 +43,40 @@ model.compile(
 ```
 
 The input layer to the model expects data with 90 features, this corresponds to 30 data points each for the x, y and velocity. Additionally, two hidden layers are used. The first hidden layer has 64 neurons with ReLU activation, and the second hidden layer has 32 neurons with ReLU activation. The output layer has 6 neurons with a softmax activation function, corresponding to the six gesture classes (left, right, up, down, r_left, r_right).
+
+### 3. Training
+The pre-processed and labeled data is used to train the model. During training, the model learns to associate the input data patterns with the corresponding gesture labels. The training process involves multiple epochs where the model's weights are adjusted to minimize the loss function.
+```
+test_loss, test_accuracy = model.evaluate(x_test, y_test)
+```
+
+## Making predictions
+For predicting gestures in real time, 30 frames of data are collected and processed to be in the same format as what the model was trained on and fed into the trained model. The model then returns an array that indicates its certainty of whether an action has been detected. An action is deemed valid only if the model is more than 85% certain.
+
+```
+pred_data = X_b.flatten()
+res = model.predict(np.expand_dims(pred_data, axis=0))[0]
+
+if res[np.argmax(res)] > 0.85:
+    detected_ges = actions[np.argmax(res)]
+    print(np.max(res))
+    print(detected_ges)
+    if detected_ges == "left":
+        ser.write(b"1$")
+    elif detected_ges == "right":
+        ser.write(b"2$")
+    elif detected_ges == "up":
+        ser.write(b"3$")
+    elif detected_ges == "down":
+        ser.write(b"4$")
+    elif detected_ges == "r_left":
+        ser.write(b"5$")
+    elif detected_ges == "r_right":
+        ser.write(b"6$")
+else:
+    print("No Gesture Detected")
+
+time.sleep(1)
+```
+
+This code snippet demonstrates the process of making predictions in real-time based on the collected sensor data. If a gesture is detected with high confidence (greater than 85%), the corresponding action is executed. Otherwise, it is indicated that no gesture was detected.
