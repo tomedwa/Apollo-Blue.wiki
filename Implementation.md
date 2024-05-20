@@ -60,4 +60,8 @@ python -W ignore predict_window.py
 The -W ignore flag is used to suppress warnings from the code that interfaces with the AWR1843 sensor, which uses a deprecated version of Python. For more details, see [ibaiGorordo's GitHub repository](https://github.com/ibaiGorordo/AWR1843-Read-Data-Python-MMWAVE-SDK-3-)
 
 ### 2. Run the GUI on the user PC
+Launch the GUI and configure any necessary shortcut key bindings. Navigate to the directory containing main.py and run the script:
+```
+python main.py
+```
 
