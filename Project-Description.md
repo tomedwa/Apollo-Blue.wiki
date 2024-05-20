@@ -3,7 +3,7 @@ Our project aims to provide users with a way of controlling computer keys or sho
 
 ## Hardware Block Diagram
 
-![hardware_block](https://github.com/tomedwa/Apollo-Blue/assets/135190075/c0f04564-dcfb-4a85-bd30-32c9fa806223)
+![hardware_block](https://github.com/tomedwa/Apollo-Blue/assets/135190075/c12cb637-cfd1-44b9-8517-619c996ea8d1)
 
 ## Set list of gestures to implement
 
