@@ -18,7 +18,9 @@ This project uses millimeter-wave sensing technology to detect and interpret hum
 
 - [M5Core2: Overview and Customization](https://github.com/tomedwa/Apollo-Blue/wiki/M5Core2:-Overview-and-Customization)
 
-- [Implementation](Implementation)
+- [Implementation](https://github.com/tomedwa/Apollo-Blue/wiki/Implementation)
+
+- [Challenges and Issues](https://github.com/tomedwa/Apollo-Blue/wiki/Challenges-and-Issues)
 
 **Equipment**
 
