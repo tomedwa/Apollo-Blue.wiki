@@ -22,6 +22,8 @@ This project uses millimeter-wave sensing technology to detect and interpret hum
 
 - [Challenges and Issues](https://github.com/tomedwa/Apollo-Blue/wiki/Challenges-and-Issues)
 
+- [Machine Learning Approach](https://github.com/tomedwa/Apollo-Blue/wiki/Machine-Learning-Approach)
+
 **Equipment**
 
 - [Equipment required](https://github.com/tomedwa/Apollo-Blue/wiki/Equipment-Required)
