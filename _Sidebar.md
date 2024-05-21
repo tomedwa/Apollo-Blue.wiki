@@ -25,5 +25,7 @@
 ## Progress
 [Progress Timeline](Progress-Timeline)
 
+[Reflections](Reflections)
+
 
 
